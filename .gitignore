@@ -1,0 +1,33 @@
+# Entorno virtual
+venv/
+.env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Caché de Streamlit
+.streamlit/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Archivos generados localmente
+resultados_cardiodss_ai.csv
+reporte_individual_cardiodss_ai.txt
+app_generico_backup.py

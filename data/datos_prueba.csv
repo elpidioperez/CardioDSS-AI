@@ -1,0 +1,11 @@
+id,edad,indicador_1,indicador_2,indicador_3,nivel_real
+1,22,30,35,40,Bajo
+2,25,45,50,55,Medio
+3,31,80,75,70,Alto
+4,28,65,60,58,Medio
+5,40,90,85,88,Alto
+6,19,20,25,30,Bajo
+7,35,55,60,50,Medio
+8,45,72,78,82,Alto
+9,23,33,28,37,Bajo
+10,50,68,70,66,Medio
